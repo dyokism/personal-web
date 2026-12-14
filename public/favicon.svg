@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Inset hard square on transparent canvas so browser tab clipping never turns it into a squircle -->
+  <rect x="6" y="6" width="52" height="52" fill="#0f0f0f"/>
+  <rect x="44" y="12" width="8" height="8" fill="#b11226"/>
+  <!-- Hard-square 90-degree geometric D -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M16 16h20v6h6v20h-6v6H16V16zm8 8v16h10V24H24z" fill="#f4f4f4"/>
+</svg>

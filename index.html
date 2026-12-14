@@ -1,267 +1,507 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dyokism | Portfolio</title>
-  <meta name="description" content="Portfolio of Dyokism (Dio Khomeini) - First-year student in Surabaya. I build lightweight web interfaces and write scripts for Linux and Android.">
-  <meta name="theme-color" content="#09090b">
+  <title>Dio Khomeini (dyokism) | Web, Android &amp; Linux Engineering</title>
+  <meta name="description" content="Portfolio of Dio Khomeini (dyokism), an Information Systems student in Surabaya building fast websites, Android system tools, and Linux utilities.">
+  <meta name="theme-color" content="#f4f4f4">
   <link rel="canonical" href="https://dyok.vercel.app/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪨</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
-  <meta property="og:title" content="Dyokism | Portfolio">
-  <meta property="og:description" content="Portfolio of Dyokism (Dio Khomeini) - First-year student in Surabaya. I build lightweight web interfaces and write scripts for Linux and Android.">
+  <meta property="og:title" content="Dio Khomeini (dyokism) | Portfolio">
+  <meta property="og:description" content="Information Systems student in Surabaya building fast websites, Android system tools, and Linux utilities.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dyok.vercel.app/">
-  <meta property="og:image" content="https://dyok.vercel.app/demo.webp">
+  <meta property="og:image" content="https://dyok.vercel.app/media/bakery-aerial.webp">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Dyokism | Portfolio">
-  <meta name="twitter:description" content="Portfolio of Dyokism (Dio Khomeini) - First-year student in Surabaya. I build lightweight web interfaces and write scripts for Linux and Android.">
-  <meta name="twitter:image" content="https://dyok.vercel.app/demo.webp">
+  <meta name="twitter:title" content="Dio Khomeini (dyokism) | Portfolio">
+  <meta name="twitter:description" content="Information Systems student in Surabaya building fast websites, Android system tools, and Linux utilities.">
+  <meta name="twitter:image" content="https://dyok.vercel.app/media/bakery-aerial.webp">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap">
-  </noscript>
-  
-  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="preload" href="/fonts/big-shoulders-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/js-init.js"></script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Dio Khomeini",
-    "alternateName": "Dyokism",
+    "alternateName": "dyokism",
     "jobTitle": "Information Systems Student",
     "url": "https://dyok.vercel.app/",
     "sameAs": [
       "https://github.com/dyokism"
     ],
     "knowsAbout": [
-      "Web Development",
-      "JavaScript",
       "TypeScript",
       "HTML5",
-      "CSS3",
+      "CSS",
       "Tailwind CSS",
-      "React",
       "Vite",
+      "React",
       "POSIX Bash",
       "Linux",
-      "Python",
-      "FFmpeg",
-      "Android Root Modules"
+      "Android Root Modules",
+      "Python"
     ]
   }
   </script>
 </head>
-<body class="bg-[#09090b] text-[#a1a1aa] font-sans antialiased selection:bg-white/20 selection:text-[#f8fafc] relative min-h-[100dvh]">
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <a href="#content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-[#18181b] focus:text-white focus:rounded-md focus:border focus:border-white">
-    Skip to main content
-  </a>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a href="#top" class="brand-mark" aria-label="dyokism, Dio Khomeini home">
+        <svg width="28" height="28" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+          <rect width="52" height="52" fill="#0f0f0f"/>
+          <rect x="38" y="6" width="8" height="8" fill="#b11226"/>
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M10 10h20v6h6v20h-6v6H10V10zm8 8v16h10V18H18z" fill="#f4f4f4"/>
+        </svg>
+        <span>dyokism</span>
+      </a>
 
-  <div id="spotlight" class="pointer-events-none fixed inset-0 z-30 transition-opacity duration-300"></div>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#systems">Systems</a>
+        <a href="#cli">Linux</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-  <div class="mx-auto min-h-screen max-w-screen-xl px-6 py-12 md:px-12 md:py-20 lg:px-24 lg:py-0">
-    <div class="lg:flex lg:justify-between lg:gap-16">
+      <button
+        id="nav-toggle"
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        Menu
+      </button>
+    </div>
+  </header>
 
-      <header class="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-1/2 lg:flex-col lg:justify-between lg:py-24">
-        <div>
-          <h1 class="text-5xl font-bold tracking-tight text-[#f8fafc] sm:text-6xl">
-            <a href="#" class="focus:outline-none focus-visible:underline">
-              Dyokism
-              <span class="block text-sm font-normal text-[#a1a1aa] mt-1">Dio Khomeini</span>
-            </a>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation" hidden>
+    <div class="wrap mobile-drawer-list">
+      <a href="#work">Work</a>
+      <a href="#systems">Systems</a>
+      <a href="#cli">Linux</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero: Name as Monument -->
+    <section id="top" class="band-light">
+      <div class="wrap hero">
+        <div class="hero-monument-wrap">
+          <h1 class="type-monument hero-monument lines">
+            <span class="line"><span data-line class="delay-0">Dio Khomeini</span></span>
           </h1>
-          <h2 class="mt-3 text-lg font-medium tracking-tight text-[#e4e4e7] sm:text-xl">
-            Information Systems Student
-          </h2>
-          <p class="mt-4 max-w-xs leading-normal text-[#a1a1aa]">
-            First-year student in Surabaya. I build lightweight web interfaces and write scripts for Linux and Android.
-          </p>
-
-          <nav class="nav hidden lg:block" aria-label="In-page jump links">
-            <ul class="mt-16 w-max space-y-4">
-              <li>
-                <a class="group flex items-center py-1 active" href="#about" aria-current="true">
-                  <span class="nav-indicator mr-4 h-px w-8 bg-[#27272a] transition-all group-hover:w-16 group-hover:bg-white group-focus-visible:w-16 group-focus-visible:bg-white motion-reduce:transition-none"></span>
-                  <span class="nav-text text-xs font-semibold tracking-wider text-[#a1a1aa] group-hover:text-[#f8fafc] group-focus-visible:text-[#f8fafc]">About</span>
-                </a>
-              </li>
-              <li>
-                <a class="group flex items-center py-1" href="#skills">
-                  <span class="nav-indicator mr-4 h-px w-8 bg-[#27272a] transition-all group-hover:w-16 group-hover:bg-white group-focus-visible:w-16 group-focus-visible:bg-white motion-reduce:transition-none"></span>
-                  <span class="nav-text text-xs font-semibold tracking-wider text-[#a1a1aa] group-hover:text-[#f8fafc] group-focus-visible:text-[#f8fafc]">Skills</span>
-                </a>
-              </li>
-              <li>
-                <a class="group flex items-center py-1" href="#projects">
-                  <span class="nav-indicator mr-4 h-px w-8 bg-[#27272a] transition-all group-hover:w-16 group-hover:bg-white group-focus-visible:w-16 group-focus-visible:bg-white motion-reduce:transition-none"></span>
-                  <span class="nav-text text-xs font-semibold tracking-wider text-[#a1a1aa] group-hover:text-[#f8fafc] group-focus-visible:text-[#f8fafc]">Projects</span>
-                </a>
-              </li>
-              <li>
-                <a class="group flex items-center py-1" href="#contact">
-                  <span class="nav-indicator mr-4 h-px w-8 bg-[#27272a] transition-all group-hover:w-16 group-hover:bg-white group-focus-visible:w-16 group-focus-visible:bg-white motion-reduce:transition-none"></span>
-                  <span class="nav-text text-xs font-semibold tracking-wider text-[#a1a1aa] group-hover:text-[#f8fafc] group-focus-visible:text-[#f8fafc]">Contact</span>
-                </a>
-              </li>
-            </ul>
-          </nav>
-
-          <nav class="tablet-nav flex lg:hidden gap-2 my-6 flex-wrap" aria-label="In-page jump links">
-            <a href="#about" class="tablet-nav-link active inline-flex items-center px-3 py-1.5 rounded-full border border-[#27272a] bg-[#121215] text-xs font-medium text-[#a1a1aa] hover:border-[#3f3f46] hover:text-[#f8fafc] transition" aria-current="true">About</a>
-            <a href="#skills" class="tablet-nav-link inline-flex items-center px-3 py-1.5 rounded-full border border-[#27272a] bg-[#121215] text-xs font-medium text-[#a1a1aa] hover:border-[#3f3f46] hover:text-[#f8fafc] transition">Skills</a>
-            <a href="#projects" class="tablet-nav-link inline-flex items-center px-3 py-1.5 rounded-full border border-[#27272a] bg-[#121215] text-xs font-medium text-[#a1a1aa] hover:border-[#3f3f46] hover:text-[#f8fafc] transition">Projects</a>
-            <a href="#contact" class="tablet-nav-link inline-flex items-center px-3 py-1.5 rounded-full border border-[#27272a] bg-[#121215] text-xs font-medium text-[#a1a1aa] hover:border-[#3f3f46] hover:text-[#f8fafc] transition">Contact</a>
-          </nav>
         </div>
 
-        <ul class="ml-1 mt-8 flex items-center gap-5" aria-label="Social media links">
-          <li>
-            <a class="inline-flex min-h-[44px] items-center gap-2 text-sm text-[#a1a1aa] transition hover:text-white focus-visible:text-white" href="https://github.com/dyokism" target="_blank" rel="noreferrer noopener">
-              <svg class="h-6 w-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-              </svg>
-              <span>github.com/dyokism</span>
+        <div class="hero-top-grid">
+          <div class="hero-copy-col delay-0" data-rise>
+            <p class="type-lead">
+              Information Systems student in Surabaya. I build fast websites, Android system tools, and Linux utilities.
+            </p>
+          </div>
+
+          <div class="hero-cta-col delay-1" data-rise>
+            <a href="#work" class="btn-primary">See selected work &rarr;</a>
+            <a href="https://github.com/dyokism" target="_blank" rel="noreferrer noopener" class="link-action">
+              GitHub
               <span class="sr-only">(opens in a new tab)</span>
             </a>
-          </li>
-        </ul>
-      </header>
-
-      <main id="content" class="pt-6 sm:pt-10 lg:w-1/2 lg:py-24">
-
-        <section id="about" class="mb-12 scroll-mt-16 md:mb-16 lg:mb-24 lg:scroll-mt-24" aria-label="About me">
-          <div class="mb-4 lg:sr-only">
-            <h2 class="text-sm font-bold uppercase tracking-widest text-[#f8fafc]">About</h2>
           </div>
-          <div class="max-w-xl space-y-4 text-sm leading-relaxed text-[#a1a1aa]">
-            <p>
-              I am a first-year Information Systems student in Surabaya. My coding journey started around late 2025 with Android rooting, writing POSIX bash scripts to fix phone lag, tune compiler caches, and squeeze performance out of budget hardware. I still spend a lot of time writing bash scripts on my Linux setup.
+        </div>
+
+        <figure class="hero-plate">
+          <img
+            src="/media/bakery-aerial.webp"
+            alt="Aerial view of PT Bayu Bagus Bakery production facility in Baron, Nganjuk"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+            decoding="sync"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 1: Featured Web Case (PT Bayu Bagus Bakery) -->
+    <section id="work" class="band-surface section-pad" aria-labelledby="work-heading">
+      <div class="wrap grid-12">
+        <div class="case-header" data-reveal>
+          <h2 id="work-heading" class="type-head">PT Bayu Bagus Bakery</h2>
+        </div>
+
+        <div class="case-media-main shutter" data-reveal>
+          <video
+            data-ambient-video
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="/media/bakery-aerial.webp"
+            width="1920"
+            height="1080"
+            aria-hidden="true"
+          >
+            <source src="/media/bakery-line.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="case-side" data-reveal>
+          <div class="case-prose">
+            <p class="type-body">
+              My father has run this commercial bakery in Baron, Nganjuk since 1995. Most wholesale buyers and grocery owners check the catalog on budget phones over spotty cellular data, so a heavy JavaScript bundle was out of the question.
             </p>
-            <p>
-              When I build media or automation utilities, I prefer keeping processing on the user's device. For example, I built a web tool using Python and FFmpeg to prepare sharp video uploads for TikTok, running the pipeline directly inside the client browser so people could use it on mobile phones without uploading files to a remote server.
-            </p>
-            <p>
-              In web development, I keep that same performance mindset. I recently built the official website and wholesale catalog for my father's commercial bakery, PT Bayu Bagus Bakery. Because most of our customers browse on their phones, I focused on mobile ergonomics, fast loading speeds, and simple WhatsApp ordering rather than heavy framework bloat.
-            </p>
-            <p>
-              At the same time, I am actively learning and building with React. Its component model and widespread industry use make it practical for larger web applications, and pairing React with TypeScript and Tailwind CSS is where I dedicate most of my current frontend practice.
+            <p class="type-body">
+              I built the site in Vanilla TypeScript, Tailwind CSS v4, and Vite on Bun. It pairs real factory photography and production-line footage with lazy-loaded embeds and direct WhatsApp ordering, keeping first load fast without stripping out the family story.
             </p>
           </div>
-        </section>
 
-        <section id="skills" class="mb-12 scroll-mt-16 md:mb-16 lg:mb-24 lg:scroll-mt-24" aria-label="Skills and Technologies">
-          <div class="mb-4 lg:sr-only">
-            <h2 class="text-sm font-bold uppercase tracking-widest text-[#f8fafc]">Skills</h2>
-          </div>
+          <figure class="case-media-sub shutter" data-reveal>
+            <img
+              src="/media/bakery-oven.webp"
+              alt="Commercial rotary baking oven inside the PT Bayu Bagus Bakery facility"
+              width="1920"
+              height="1080"
+              loading="lazy"
+            >
+          </figure>
 
-          <div class="max-w-xl space-y-6">
-            <div class="spotlight-card rounded-lg border border-[#27272a] bg-[#121215] p-5 transition duration-200 hover:border-[#3f3f46]">
-              <h3 class="text-sm font-semibold text-[#f4f4f5] mb-3">Frontend & Web</h3>
-              <ul class="flex flex-wrap gap-2 text-xs text-[#e4e4e7]">
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/javascript.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>JavaScript</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/typescript.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>TypeScript</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/html5.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>HTML5</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/css.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>CSS3</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/tailwindcss.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>Tailwind CSS</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/vite.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>Vite</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/react.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>React (Active Learning)</span>
-                </li>
-              </ul>
+          <dl class="case-meta-list">
+            <div>
+              <dt class="case-meta-label">Stack</dt>
+              <dd class="case-meta-value">TypeScript, Tailwind v4, Vite, Bun</dd>
             </div>
-
-            <div class="spotlight-card rounded-lg border border-[#27272a] bg-[#121215] p-5 transition duration-200 hover:border-[#3f3f46]">
-              <h3 class="text-sm font-semibold text-[#f4f4f5] mb-3">Systems & Scripting</h3>
-              <ul class="flex flex-wrap gap-2 text-xs text-[#e4e4e7]">
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/gnubash.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>POSIX Bash</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/linux.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>Linux</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/python.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>Python</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/ffmpeg.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>FFmpeg</span>
-                </li>
-                <li class="inline-flex items-center gap-1.5 rounded border border-[#27272a] bg-[#18181b] px-2.5 py-1">
-                  <img src="/icons/android.svg" class="h-3.5 w-3.5" width="14" height="14" loading="lazy" alt="" aria-hidden="true">
-                  <span>Android Root Modules</span>
-                </li>
-              </ul>
+            <div>
+              <dt class="case-meta-label">Location</dt>
+              <dd class="case-meta-value">Baron, Nganjuk (since 1995)</dd>
             </div>
-          </div>
-        </section>
+          </dl>
 
-        <section id="projects" class="mb-12 scroll-mt-16 md:mb-16 lg:mb-24 lg:scroll-mt-24" aria-label="Featured projects">
-          <div class="mb-4 lg:sr-only">
-            <h2 class="text-sm font-bold uppercase tracking-widest text-[#f8fafc]">Projects</h2>
-          </div>
-
-          <div id="projects-list" class="max-w-xl space-y-8"></div>
-        </section>
-
-        <section id="contact" class="mb-12 scroll-mt-16 md:mb-16 lg:mb-24 lg:scroll-mt-24" aria-label="Contact information">
-          <div class="mb-4 lg:sr-only">
-            <h2 class="text-sm font-bold uppercase tracking-widest text-[#f8fafc]">Contact</h2>
-          </div>
-
-          <div class="spotlight-card max-w-xl rounded-xl border border-[#27272a] bg-[#121215] p-5 sm:p-8 text-center transition hover:border-[#3f3f46]">
-            <h3 class="text-xl font-bold text-[#f8fafc]">Get in touch</h3>
-            <p class="mt-3 text-sm leading-relaxed text-[#a1a1aa]">
-              Feel free to reach out if you have a project in mind, want to collaborate, or just want to say hi.
-            </p>
-
-            <a id="email-btn" href="#" data-user="diokhomeini101" data-domain="gmail.com" class="mt-6 inline-flex max-w-full items-center gap-2 rounded-lg border border-[#3f3f46] bg-[#18181b] px-4 py-3 sm:px-6 font-mono text-xs sm:text-sm font-medium text-white transition duration-200 hover:border-[#a1a1aa] hover:bg-[#27272a] hover:shadow-md hover:shadow-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
-              <svg class="h-4 w-4 shrink-0 text-[#e4e4e7]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-              </svg>
-              <span class="truncate">diokhomeini101@gmail.com</span>
+          <div class="case-actions">
+            <a href="https://bayubagus.vercel.app/" target="_blank" rel="noreferrer noopener" class="btn-primary">
+              Visit live site
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+            <a href="https://github.com/dyokism/PTBayuBagusBakery" target="_blank" rel="noreferrer noopener" class="link-action">
+              View source
+              <span class="sr-only">(opens in a new tab)</span>
             </a>
           </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
-        <footer class="max-w-xl text-xs text-[#a1a1aa] pb-16">
-          <p>
-            Built with TypeScript, Tailwind CSS, and Vite. Hosted on Vercel.
+    <!-- Section 2: Android Systems (SkiaVK v4 & DexForge v4) -->
+    <section id="systems" class="band-light section-pad" aria-labelledby="systems-heading">
+      <div class="wrap grid-12">
+        <div class="systems-intro" data-reveal>
+          <h2 id="systems-heading" class="type-head">Android Root Modules</h2>
+          <p class="type-lead">
+            Two open-source modules for KernelSU, APatch, MMRL, and Magisk, each controlled through a Material You WebUI instead of terminal flags.
           </p>
-        </footer>
+        </div>
 
-      </main>
-    </div>
-  </div>
+        <!-- SkiaVK v4 -->
+        <article class="module-block" data-reveal data-screen-switcher>
+          <div class="module-info">
+            <div class="module-title-row">
+              <h3 class="module-title">SkiaVK v4</h3>
+              <span class="star-badge nums">GitHub stars: <!--STAR:dyokism/SkiaVK--></span>
+            </div>
+
+            <p class="type-lead">Vulkan HWUI rendering with automatic bootloop recovery.</p>
+
+            <p class="type-body">
+              Many Android ROMs still draw apps with older OpenGL defaults even when the GPU has capable Vulkan drivers. SkiaVK switches app rendering over to Vulkan and exposes SurfaceFlinger RenderEngine controls plus one-tap shader cache purges inside a Material You WebUI.
+            </p>
+
+            <p class="type-body">
+              If a bad system update fails to finish booting three times in a row, the bootloop guard turns SkiaVK off on the fourth attempt so the phone starts normally.
+            </p>
+
+            <dl class="module-specs">
+              <div>
+                <dt class="case-meta-label">Targets</dt>
+                <dd class="case-meta-value">Android 10+ with Vulkan GPU</dd>
+              </div>
+              <div>
+                <dt class="case-meta-label">Root managers</dt>
+                <dd class="case-meta-value">KernelSU, APatch, MMRL, Magisk</dd>
+              </div>
+            </dl>
+
+            <div class="case-actions">
+              <a href="https://github.com/dyokism/SkiaVK" target="_blank" rel="noreferrer noopener" class="link-action">
+                Inspect SkiaVK on GitHub
+                <span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="module-visual">
+            <div class="screen-tabs" role="group" aria-label="SkiaVK WebUI screens">
+              <button
+                type="button"
+                class="screen-tab is-active"
+                aria-pressed="true"
+                data-screen-btn
+                data-src="/media/skiavk-home.webp"
+                data-alt="SkiaVK v4 Material You WebUI home tab showing active Vulkan renderer status"
+                data-caption="Home tab: live HWUI renderer status and bootloop guard state."
+              >
+                Home status
+              </button>
+              <button
+                type="button"
+                class="screen-tab"
+                aria-pressed="false"
+                data-screen-btn
+                data-src="/media/skiavk-pipeline.webp"
+                data-alt="SkiaVK v4 WebUI pipeline tab showing SurfaceFlinger RenderEngine and shader purge controls"
+                data-caption="Pipeline tab: SurfaceFlinger RenderEngine, fence sync, and shader cache purge."
+              >
+                Render pipeline
+              </button>
+            </div>
+
+            <figure class="phone-stage">
+              <img
+                data-screen-img
+                src="/media/skiavk-home.webp"
+                alt="SkiaVK v4 Material You WebUI home tab showing active Vulkan renderer status"
+                width="720"
+                height="1560"
+                loading="lazy"
+              >
+            </figure>
+
+            <p class="type-small muted" data-screen-caption>
+              Home tab: live HWUI renderer status and bootloop guard state.
+            </p>
+          </div>
+        </article>
+
+        <!-- DexForge v4 -->
+        <article class="module-block module-block--flip" data-reveal data-screen-switcher>
+          <div class="module-info">
+            <div class="module-title-row">
+              <h3 class="module-title">DexForge v4</h3>
+              <span class="star-badge nums">GitHub stars: <!--STAR:dyokism/DexForge--></span>
+            </div>
+
+            <p class="type-lead">Thermal-aware ART compilation pinned to cooler CPU clusters.</p>
+
+            <p class="type-body">
+              Android's background app compiler either waits forever to run or turns the phone into a hand warmer when forced manually. DexForge pins background ART compilation to non-Prime SoC cores and compiles apps in short, interruptible batches while charging with the screen off.
+            </p>
+
+            <p class="type-body">
+              CPU profiles apply live without rebooting. Idle batches stop automatically below 50% battery, above 38°C battery temperature, or if free space on /data drops under 1&nbsp;GB.
+            </p>
+
+            <dl class="module-specs">
+              <div>
+                <dt class="case-meta-label">Profiles</dt>
+                <dd class="case-meta-value">Eco, Balanced, Fast (live switch)</dd>
+              </div>
+              <div>
+                <dt class="case-meta-label">Safety limits</dt>
+                <dd class="case-meta-value">38°C ceiling, 50% battery, 1&nbsp;GB /data</dd>
+              </div>
+            </dl>
+
+            <div class="case-actions">
+              <a href="https://github.com/dyokism/DexForge" target="_blank" rel="noreferrer noopener" class="link-action">
+                Inspect DexForge on GitHub
+                <span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="module-visual">
+            <div class="screen-tabs" role="group" aria-label="DexForge WebUI screens">
+              <button
+                type="button"
+                class="screen-tab is-active"
+                aria-pressed="true"
+                data-screen-btn
+                data-src="/media/dexforge-home.webp"
+                data-alt="DexForge v4 Material You WebUI home tab showing ART compilation status"
+                data-caption="Home tab: live compiler status, active profile, and thermal headroom."
+              >
+                Overview
+              </button>
+              <button
+                type="button"
+                class="screen-tab"
+                aria-pressed="false"
+                data-screen-btn
+                data-src="/media/dexforge-engine.webp"
+                data-alt="DexForge v4 WebUI engine tab showing CPU pinning, filter, and thermal ceiling controls"
+                data-caption="Engine tab: SoC cluster pinning, compiler filter, and micro-batch ceiling."
+              >
+                Engine controls
+              </button>
+            </div>
+
+            <figure class="phone-stage">
+              <img
+                data-screen-img
+                src="/media/dexforge-home.webp"
+                alt="DexForge v4 Material You WebUI home tab showing ART compilation status"
+                width="360"
+                height="780"
+                loading="lazy"
+              >
+            </figure>
+
+            <p class="type-small muted" data-screen-caption>
+              Home tab: live compiler status, active profile, and thermal headroom.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Linux CLI (dns-switch live interactive fragment) -->
+    <section id="cli" class="band-surface section-pad" aria-labelledby="cli-heading">
+      <div class="wrap grid-12">
+        <div class="cli-copy" data-reveal>
+          <h2 id="cli-heading" class="type-head">Private DNS for Linux</h2>
+
+          <p class="type-body">
+            Switching encrypted DNS providers on Linux usually means editing /etc/resolv.conf by hand or watching NetworkManager overwrite your config on the next Wi-Fi reconnect.
+          </p>
+
+          <p class="type-body">
+            dns-switch configures DNS over TLS (port&nbsp;853) and DNSSEC directly through systemd-resolved on Arch, Debian, Ubuntu, and Fedora. It leaves Docker bridges and full-tunnel VPNs alone, verifies TLS certificates during latency benchmarks, and rolls back to router DHCP if a hotel captive portal blocks port&nbsp;853.
+          </p>
+
+          <div class="case-actions">
+            <a href="https://github.com/dyokism/dns-switch" target="_blank" rel="noreferrer noopener" class="link-action">
+              Inspect dns-switch on GitHub
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="cli-workbench-wrap" data-reveal>
+          <div id="dns-workbench" data-ui tabindex="0" aria-label="Interactive dns-switch terminal preview. Use arrow keys or j and k to select providers, press b to benchmark.">
+            <div class="dns-topbar">
+              <span class="dns-title">dns-switch interactive picker (wlan0 · j/k · b to bench)</span>
+              <button type="button" class="dns-bench-btn" data-dns-bench>Run bench</button>
+            </div>
+
+            <div class="dns-list" data-dns-list role="group" aria-label="DNS providers"></div>
+
+            <div class="dns-output">
+              <div class="dns-cmd"><code data-dns-cmd>$ dns-switch cloudflare</code></div>
+              <div class="dns-kv"><span>Upstream</span><strong data-dns-endpoints>1.1.1.1#one.one.one.one</strong></div>
+              <div class="dns-kv"><span>Transport</span><strong data-dns-protocol>DNS over TLS (port 853)</strong></div>
+              <div class="dns-kv"><span>DNSSEC</span><strong data-dns-dnssec>Validated</strong></div>
+              <div class="dns-kv"><span>Behavior</span><strong data-dns-note>Lowest median TLS handshake across three probes on wlan0.</strong></div>
+              <div class="dns-status" data-dns-status aria-live="polite">Click any provider to inspect its switch profile, or run a 3-sample benchmark.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: About (Side Facts, Wide Paragraph - 34% vertical axis) -->
+    <section id="about" class="band-light section-pad" aria-labelledby="about-heading">
+      <h2 id="about-heading" class="sr-only">About Dio Khomeini</h2>
+      <div class="wrap">
+        <div class="about-row" data-reveal>
+          <dl class="about-facts">
+            <div>
+              <dt class="fact-label">Based in</dt>
+              <dd class="fact-value">Surabaya, Indonesia</dd>
+            </div>
+            <div>
+              <dt class="fact-label">Studying</dt>
+              <dd class="fact-value">Information Systems</dd>
+            </div>
+            <div>
+              <dt class="fact-label">Handle</dt>
+              <dd class="fact-value">dyokism</dd>
+            </div>
+          </dl>
+
+          <div class="about-prose">
+            <p class="type-lead">
+              I started tinkering with a budget Samsung phone in 2025, got curious about Linux along the way, and kept building from there. I like software that stays native, stable, and fast. If a tweak sounds too good to be true, it usually is, so I stick to one rule: real gain has to outweigh the risk.
+            </p>
+            <p class="type-body">
+              Today I balance Information Systems coursework in Surabaya with building real websites for local businesses and maintaining open-source Android and Linux tools. I also work closely with AI as a daily coding partner while pushing deeper into TypeScript, Tailwind CSS, and React.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-row" data-reveal>
+          <div class="cap-label">Capabilities</div>
+          <div class="cap-columns">
+            <div class="cap-group">
+              <h3>Web</h3>
+              <ul class="cap-list">
+                <li>TypeScript &amp; Vanilla JS</li>
+                <li>HTML5 &amp; Accessibility</li>
+                <li>Tailwind CSS &amp; Vite</li>
+                <li>React</li>
+              </ul>
+            </div>
+
+            <div class="cap-group">
+              <h3>Systems</h3>
+              <ul class="cap-list">
+                <li>POSIX Bash</li>
+                <li>Linux &amp; systemd</li>
+                <li>Android Root Modules</li>
+                <li>Python</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Contact (The Email as Display Type - Inverted Ground) -->
+    <section id="contact" class="band-inverse" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="sr-only">Contact</h2>
+      <div class="wrap contact-scene">
+        <p class="type-lead contact-invite" data-reveal>
+          Available for freelance web work, internships, or open-source collaboration.
+        </p>
+
+        <div id="contact-email-slot" data-reveal>
+          <button id="reveal-email-btn" type="button" class="contact-email-link">
+            Send an email &rarr;
+          </button>
+          <p class="contact-email-hint">Click to reveal address (protected from static scrapers).</p>
+        </div>
+
+        <footer class="contact-footer">
+          <div>Surabaya, Indonesia &middot; Dio Khomeini (dyokism)</div>
+          <div class="contact-footer-links">
+            <a href="https://github.com/dyokism" target="_blank" rel="noreferrer noopener">
+              GitHub
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+            <button id="copy-email-btn" type="button">Copy email</button>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
 
   <script type="module" src="/src/main.ts"></script>
 </body>

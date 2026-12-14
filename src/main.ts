@@ -1,11 +1,12 @@
 import './styles/main.css';
-import { initSpotlight } from './scripts/spotlight';
-import { initScrollObserver } from './scripts/scroll-observer';
+import { initNavigation } from './modules/navigation';
+import { initReveal } from './modules/reveal';
+import { initAndroidTabs } from './modules/android-tabs';
+import { initDnsWorkbench } from './modules/dns-workbench';
+import { initContact } from './modules/contact';
 
-initSpotlight();
-initScrollObserver();
-
-const emailBtn = document.getElementById('email-btn') as HTMLAnchorElement | null;
-if (emailBtn?.dataset.user && emailBtn?.dataset.domain) {
-  emailBtn.href = `mailto:${emailBtn.dataset.user}@${emailBtn.dataset.domain}`;
-}
+initNavigation();
+initReveal();
+initAndroidTabs();
+initDnsWorkbench();
+initContact();
